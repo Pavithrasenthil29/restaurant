@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flavour House</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="logo">Flavour House</div>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#" id="reserveBtn">Reserve</a></li>
+      </ul>
+      <div class="menu-toggle" id="menuToggle">&#9776;</div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1 id="hero-heading">Welcome to Flavour House</h1>
+      <p>Enjoy delicious dishes made with love and fresh ingredients.</p>
+      <a href="#menu" class="btn" id="hero-btn">View Our Menu</a>
+    </div>
+  </section>
+
+  <!-- Reservation Modal -->
+  <div class="modal" id="reservationModal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2>Reserve a Table</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="date" required>
+        <input type="time" required>
+        <input type="number" placeholder="Number of Guests" required>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/whatsapp.png" alt="WhatsApp">
+  </a>
+
+<!-- About Us Section -->
+  <section class="about-section" id="about">
+    <div class="about-container">
+      <div class="about-text">
+        <h2 id="about-heading">About Flavour House</h2>
+        <p id="about-description">
+          At Flavour House, we blend tradition with innovation to bring you delightful dining experiences. Our chefs are passionate about crafting dishes that awaken your taste buds and nourish your soul. Whether you're here for a cozy meal or a festive celebration, our warm ambiance and fresh ingredients promise a memorable time.
+        </p>
+      </div>
+      <div class="about-image">
+        <img src="https://purepng.com/public/uploads/large/purepng.com-chefcheftrained-professional-cookfood-preparationkitchenchefsexperienced-1421526669807fgp5t.png " alt="Our Chef" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial Slider -->
+  <section class="testimonial-section">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial-slider">
+      <button class="slider-btn prev">&#10094;</button>
+      <div class="testimonial-container" id="testimonialContainer">
+        <div class="testimonial">
+          <p>"Absolutely loved the ambience and food. The staff was very friendly too!"</p>
+          <h4>— Aarti S.</h4>
+        </div>
+        <div class="testimonial">
+          <p>"Hands down the best pasta I've had in years. Highly recommend!"</p>
+          <h4>— Rahul V.</h4>
+        </div>
+        <div class="testimonial">
+          <p>"Flavour House is my go-to for family dinners. Everything tastes homemade."</p>
+          <h4>— Meena K.</h4>
+        </div>
+      </div>
+      <button class="slider-btn next">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- Menu Preview Section -->
+  <section class="menu-section" id="menu">
+    <h2>Our Menu</h2>
+
+    <div class="menu-filters">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="starters">Starters</button>
+      <button class="filter-btn" data-category="mains">Mains</button>
+      <button class="filter-btn" data-category="desserts">Desserts</button>
+    </div>
+
+    <div class="menu-items" id="menuItems">
+      <div class="menu-card" data-category="starters">
+        <img src="https://png.pngtree.com/png-clipart/20231020/original/pngtree-bruschetta-italian-food-png-image_13381141.png" alt="Starter" />
+        <h3>Bruschetta</h3>
+        <p>Grilled bread topped with tomatoes & basil.</p>
+        <div class="price-rating">
+          <span class="price">₹160</span>
+          <span class="stars">⭐⭐⭐⭐</span>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="mains">
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/027/144/753/small_2x/penne-pasta-with-tomato-sauce-parmesan-cheese-and-basil-on-transparent-background-png.png" alt="Main Dish" />
+        <h3>Veggie Pasta</h3>
+        <p>Fresh pasta tossed in basil tomato sauce.</p>
+        <div class="price-rating">
+          <span class="price">₹320</span>
+          <span class="stars">⭐⭐⭐⭐⭐</span>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="desserts">
+        <img src="https://static.vecteezy.com/system/resources/previews/025/064/846/original/chocolate-lava-cake-with-ai-generated-free-png.png" alt="Dessert" />
+        <h3>Chocolate Lava Cake</h3>
+        <p>Molten center served warm with vanilla cream.</p>
+        <div class="price-rating">
+          <span class="price">₹190</span>
+          <span class="stars">⭐⭐⭐⭐</span>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="mains">
+        <img src="https://static.vecteezy.com/system/resources/previews/021/665/568/non_2x/delicious-grilled-chicken-cutout-png.png" alt="Main Dish" />
+        <h3>Grilled Chicken</h3>
+        <p>Served with herbs and seasonal veggies.</p>
+        <div class="price-rating">
+          <span class="price">₹360</span>
+          <span class="stars">⭐⭐⭐⭐⭐</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- View Full Menu CTA -->
+    <div class="menu-cta">
+      <a href="#full-menu" class="cta-button">View Full Menu</a>
+    </div>
+  </section>
+
+  <section class="specials-section" id="specials">
+  <h2 class="section-title">Specials & Offers</h2>
+  <p class="section-subtitle">Delicious deals made just for you!</p>
+
+  <div class="specials-container">
+    <div class="special-card fade-in">
+      <img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/buy-one-get-one-free-pizza-offer-design-template-578602de38cb8441f427444626702ab1_screen.jpg?ts=1690909229" alt="Special 1" />
+      <div class="special-info">
+        <h3>Buy 1 Get 1 Free Pizza</h3>
+        <p>Available every Friday! Don’t miss the cheesy delight.</p>
+        <a href="#" class="order-btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="special-card fade-in">
+      <img src="https://mcdonalds.com.pk/wp-content/uploads/2022/08/06-Double-McCrispy.png" alt="Special 2" />
+      <div class="special-info">
+        <h3>Combo Meal @ ₹199</h3>
+        <p>Burger + Fries + Drink – Value-packed and tasty!</p>
+        <a href="#" class="order-btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="special-card fade-in">
+      <img src="https://static.vecteezy.com/system/resources/previews/047/561/793/original/a-decadent-dessert-platter-png.png" alt="Special 3" />
+      <div class="special-info">
+        <h3>Free Dessert on ₹500+</h3>
+        <p>Enjoy a sweet treat with your large orders!</p>
+        <a href="#" class="order-btn">Order Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery-section" id="gallery">
+  <h2 class="section-title">Our Gallery</h2>
+  <p class="section-subtitle">A glimpse of our delicious moments</p>
+
+  <div class="gallery-grid">
+    <img src="https://static.vecteezy.com/system/resources/previews/047/601/523/non_2x/delicious-chicken-fried-rice-with-vegetables-and-herbs-cut-out-stock-png.png" alt="Gallery Image" class="gallery-img" />
+    <img src="https://cdn.pixabay.com/photo/2018/04/17/23/04/food-3329079_960_720.png" alt="Gallery Image" class="gallery-img" />
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/039/239/173/small_2x/ai-generated-fried-chicken-fried-chicken-free-png.png" alt="Gallery Image" class="gallery-img" />
+    <img src="https://static.vecteezy.com/system/resources/previews/021/217/693/original/haute-cuisine-food-png.png" alt="Gallery Image" class="gallery-img" />
+    <img src="https://static.vecteezy.com/system/resources/previews/027/144/722/original/penne-pasta-with-tomato-sauce-parmesan-cheese-and-basil-on-transparent-background-png.png" alt="Gallery Image" class="gallery-img" />
+    <img src="https://www.noorjahan-restaurant.co.uk/assets/images/gallery/3.jpg" alt="Gallery Image" class="gallery-img" />
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img" />
+  </div>
+</section>
+
+
+ 
+<!-- Location & Contact Section -->
+<section class="contact-section" id="contact">
+  <div class="contact-container">
+    <div class="map-box">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.1769621539436!2d76.98316867488623!3d10.793196489367108!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba85b2f1b1f0e65%3A0x5d87f6dbd5da8be5!2sErode%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1699999999999"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+      ></iframe>
+    </div>
+
+    <div class="info-form-box">
+      <div class="contact-info">
+        <h2>Contact Us</h2>
+        <p><strong>Address:</strong> 123 Foodie Street, Erode, TN</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Email:</strong> info@deliciousbite.com</p>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h2>DeliciousBite</h2>
+      <p>Your favorite place to enjoy delightful meals and happy moments.</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#specials">Specials</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-newsletter">
+      <h3>Subscribe</h3>
+      <form id="newsletterForm">
+        <input type="email" placeholder="Your Email" required />
+        <button type="submit">Subscribe</button>
+      </form>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/919876543210" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 DeliciousBite. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- Font Awesome for icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+<a href="https://wa.me/919876543210" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
